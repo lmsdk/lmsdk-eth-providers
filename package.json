@@ -23,7 +23,7 @@
 		"web3": "1.2.2",
 		"web3-core-helpers": "1.2.0",
 		"xhr2-cookies": "1.1.0",
-        "underscore": "1.9.1",
+        "underscore": "1.13.8",
         "websocket": "github:web3-js/WebSocket-Node#polyfill/globalThis"
 	}
 }
